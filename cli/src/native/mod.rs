@@ -78,3 +78,6 @@ mod e2e_tests;
 mod parity_tests;
 #[cfg(test)]
 pub(crate) mod test_wire;
+
+// Fork patch (PATCHED.md): Runtime.enable is opt-in.
+pub(crate) mod noruntime;
